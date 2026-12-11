@@ -1,18 +1,19 @@
 # Team Eramarindo Photo Gallery
 
-A responsive, browser-based photo gallery for Eramarindo Corporation and Group Team activity documentation.
+Standalone GitHub repository for the Eramarindo Corporation & Group Team photo gallery.
 
-## Contents
+## Files
+- `index.html` — responsive gallery, category filters, text search and fullscreen photo viewer.
+- `assets/team-eramarindo-photo-gallery-sprite.webp` — photo gallery images.
+- `assets/emap-official-logo.jpg` — official EmAP logo.
+- `assets/gallery-controls.js` — repository-local day/night mode control.
 
-- `index.html` — standalone gallery page with category filters, text search, photo lightbox, keyboard close, responsive layout, and the Eramarindo day/night theme and 13-language website controls.
-- Gallery imagery is served from the public Eramarindo Corporation website repository to avoid duplicating large binary assets in this repository.
+All HTML, CSS, JavaScript and imagery are stored in this repository; no external hosting or asset repository is required.
 
-## Local preview
-
-Open `index.html` in a modern browser while connected to the internet. The global brand, language, theme and gallery image assets are loaded from the Eramarindo Corporation website.
+## Preview
+Open `index.html` in a modern browser.
 
 ## GitHub Pages
+This repository is private. Public Pages will not be available until Pages is enabled for this repository and its visibility/plan allows public publication. Configure from GitHub: Settings → Pages → Deploy from a branch → `main` → `/(root)`.
 
-This repository is currently configured as a private source repository. To make the gallery public through GitHub Pages, Pages must be enabled for this repository (Settings → Pages → Deploy from a branch → `main` / `/(root)`). The owner must ensure the repository plan/visibility supports the intended public Pages access.
-
-The current public gallery remains available through the Eramarindo Corporation website until the dedicated repository's Pages deployment is enabled.
+Dates are shown only where visible source captions support them; otherwise the records are marked Undated.
